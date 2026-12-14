@@ -4,6 +4,12 @@
       <stop offset="0%" stop-color="#FFF8E1"/>
       <stop offset="50%" stop-color="#FFE082"/>
       <stop offset="100%" stop-color="#F5C542"/>
+      <animate
+        attributeName="x1"
+        values="0%;100%;0%"
+        dur="8s"
+        repeatCount="indefinite"
+      />
     </linearGradient>
     <path id="wave" d="M0 185 C180 145 300 215 470 175 C650 130 780 205 950 165 C1060 140 1130 155 1200 125 L1200 220 L0 220 Z"/>
   </defs>
