@@ -1,23 +1,64 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220">
   <defs>
-    <linearGradient id="g" x1="0" x2="1">
-      <stop offset="0%" stop-color="#FFF8E1"/>
-      <stop offset="50%" stop-color="#FFE082"/>
-      <stop offset="100%" stop-color="#F5C542"/>
-      <animate
-        attributeName="x1"
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF8E1">
+        <animate attributeName="stop-color"
+          values="#FFF8E1;#FFE082;#FFF8E1"
+          dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#FFE082">
+        <animate attributeName="stop-color"
+          values="#FFE082;#F5C542;#FFE082"
+          dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#F5C542">
+        <animate attributeName="stop-color"
+          values="#F5C542;#FFF8E1;#F5C542"
+          dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <animate attributeName="x1"
         values="0%;100%;0%"
-        dur="8s"
-        repeatCount="indefinite"
-      />
+        dur="12s" repeatCount="indefinite"/>
     </linearGradient>
-    <path id="wave" d="M0 185 C180 145 300 215 470 175 C650 130 780 205 950 165 C1060 140 1130 155 1200 125 L1200 220 L0 220 Z"/>
+
+    <path id="wave"
+      d="M0 185 C180 145 300 215 470 175 C650 130 780 205 950 165 C1060 140 1130 155 1200 125 L1200 220 L0 220 Z"/>
   </defs>
+
   <rect width="1200" height="220" fill="url(#g)"/>
-  <use href="#wave" fill="#FFFDF5" opacity=".75"/>
-  <text x="600" y="82" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#3B2F14">Samruddhi Ghawade</text>
-  <text x="600" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#3B2F14">Full Stack &amp; Backend Developer · AI/ML</text>
-  <circle cx="1080" cy="52" r="8" fill="#F5C542"/>
-  <circle cx="1110" cy="75" r="5" fill="#E7A900"/>
-  <circle cx="1145" cy="45" r="6" fill="#FFFDF5"/>
+
+  <use href="#wave" fill="#FFFDF5" opacity=".75">
+    <animateTransform attributeName="transform"
+      type="translate"
+      values="0 0; 0 -8; 0 0"
+      dur="6s" repeatCount="indefinite"/>
+  </use>
+
+  <text x="600" y="82" text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="46" font-weight="700" fill="#3B2F14">
+    Samruddhi Ghawade
+  </text>
+
+  <text x="600" y="122" text-anchor="middle"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="20" fill="#3B2F14">
+    Full Stack &amp; Backend Developer · AI/ML
+  </text>
+
+  <circle cx="1080" cy="52" r="8" fill="#F5C542">
+    <animate attributeName="cy" values="52;38;52"
+      dur="4s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="1110" cy="75" r="5" fill="#E7A900">
+    <animate attributeName="cy" values="75;88;75"
+      dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="1145" cy="45" r="6" fill="#FFFDF5">
+    <animate attributeName="cy" values="45;32;45"
+      dur="3.5s" repeatCount="indefinite"/>
+  </circle>
 </svg>
