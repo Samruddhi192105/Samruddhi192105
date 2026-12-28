@@ -1,8 +1,8 @@
 | Repository | Language | Stars | Description |
 |---|---|---:|---|
+| [WheelSlot](https://github.com/Samruddhi192105/WheelSlot) | JavaScript | 0 | No description |
 | [LP-IV](https://github.com/Samruddhi192105/LP-IV) | JavaScript | 0 | No description |
 | [LP-III](https://github.com/Samruddhi192105/LP-III) | Python | 0 | No description |
-| [WheelSlot](https://github.com/Samruddhi192105/WheelSlot) | JavaScript | 0 | No description |
 | [stylefit](https://github.com/Samruddhi192105/stylefit) | JavaScript | 0 | No description |
 | [Samruddhi192105](https://github.com/Samruddhi192105/Samruddhi192105) | Python | 0 | No description |
 | [Portfolio](https://github.com/Samruddhi192105/Portfolio) | TypeScript | 0 | No description |
